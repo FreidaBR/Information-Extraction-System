@@ -1,0 +1,7 @@
+Invoice Number: INV-101
+
+Date: 10-06-2025
+
+Vendor: ABC Electronics
+
+Total Amount: ₹12500

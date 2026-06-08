@@ -1,0 +1,43 @@
+VAYU RENEWABLES PVT LTD
+
+Plot 45, HITEC City, Hyderabad, TG - 500081
+
+GSTIN: 36AAAAA1111A1Z1
+
+Tax Invoice No: VR-2026-0492
+
+Date: 04-06-2026
+
+Billed To:
+
+NeoTech Solutions Ind Corp
+
+M G Road, Bengaluru, KA - 560001
+
+GSTIN: 29BBBBB2222B2Z2
+
+---------------------------------------------------------------------------
+
+Item Description             HSN/SAC   Qty   Unit Price (₹)   Amount (₹)
+
+---------------------------------------------------------------------------
+
+1. Server Rack Maintenance   998713    2     25,000.00        50,000.00
+
+2. High-Speed Fiber Patch    854470    10    1,200.00         12,000.00
+
+---------------------------------------------------------------------------
+
+Taxable Value: ₹62,000.00
+
+Inter-State Transaction (TG to KA):
+
+IGST @ 18%: ₹11,160.00
+
+CGST: ₹0.00
+
+SGST: ₹0.00
+
+Total Invoice Amount: ₹73,160.00
+
+Amount in words: Seventy-Three Thousand One Hundred and Sixty Rupees Only.
